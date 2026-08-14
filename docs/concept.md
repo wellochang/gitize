@@ -118,7 +118,7 @@ repo 本身就是資料庫 + 應用邏輯 + 修改紀錄（audit trail）
 ## 目前待設計 / 下一步
 
 - [ ] `/new-app` scaffold command：在 `gitize` repo 跑，生出新 app repo 的標準骨架
-- [ ] 第一個實際 app（例如飲食追蹤）：手動實作 classify + write + commit 邏輯，不求通用
+- [x] 第一個實際 app（飲食追蹤）：手動實作 classify + write + commit 邏輯，不求通用（見 `templates/diet-tracker/`）
 - [ ] 等有至少兩個 app 跑過一輪之後，再回頭把重複的部分抽象回 `gitize`（避免過早抽象）
 - [x] git 操作（commit / push / branch / PR / Issue / label）的語意定義，以及依應用類型的初步觸發規則（見上方「Git 操作語意定義」「依應用類型的觸發規則」）
 - [ ] 判斷「這筆輸入是不是既有 PR/Issue 的延續」的具體規則（目前只有原則，沒有實作方式）
