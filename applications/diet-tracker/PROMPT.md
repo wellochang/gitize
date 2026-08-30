@@ -1,11 +1,8 @@
----
-name: food-log
-description: 使用者傳送食物照片時觸發，估算熱量/蛋白質/碳水並寫入當日飲食紀錄檔案
----
+# 飲食追蹤
 
-# food-log
+由根目錄 [`CLAUDE.md`](../../CLAUDE.md) 路由過來後，依這份文件的邏輯處理。
 
-## 觸發時機
+## 適用範圍
 
 使用者在對話中傳送食物照片（可能搭配文字描述份量、食材）。
 
@@ -47,7 +44,7 @@ description: 使用者傳送食物照片時觸發，估算熱量/蛋白質/碳�
 
 ## Commit
 
-直接 `commit + push`（不開 branch/PR ——飲食紀錄屬於高頻、低風險資料，見 `docs/concept.md`）。
+直接 `commit + push`（不開 branch/PR ——飲食紀錄屬於高頻、低風險資料，見 [`docs/concept.md`](../../docs/concept.md)）。
 
 Commit message 格式：
 

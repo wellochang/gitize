@@ -1,11 +1,13 @@
-# templates/diet-tracker
+# applications/diet-tracker
 
-第一個實際 gitized app：飲食追蹤。手動實作，不求通用（見 `docs/concept.md` 的「目前待設計 / 下一步」）。
+第一個實際 gitized app：飲食追蹤。手動實作，不求通用（見 [`docs/concept.md`](../../docs/concept.md) 的「目前待設計 / 下一步」）。
+
+由 repo 根目錄 [`CLAUDE.md`](../../CLAUDE.md) 的通用邏輯判斷輸入符合這個應用的範圍後，切換過來使用。
 
 ## 流程
 
 1. 使用者傳一張食物照片（可搭配文字描述份量）給 Claude app
-2. Agent 讀取 `.claude/skills/food-log/SKILL.md`，估算熱量、蛋白質、碳水
+2. Agent 讀取 [`PROMPT.md`](./PROMPT.md)，估算熱量、蛋白質、碳水
 3. Agent 找到（或建立）對應的月資料夾與當日檔案，附加一筆紀錄
 4. 直接 `commit + push`（依 `docs/concept.md` 的分類，飲食紀錄屬於「高頻、低風險」資料寫入，不走 PR）
 
